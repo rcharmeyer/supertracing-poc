@@ -1,0 +1,12 @@
+{
+  "name": "supertracing-poc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone proof-of-concept: a supertrace expresses 'shared up to a fork, isolated after it, in both content and authority'.",
+  "exports": "./src/supertrace.ts",
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  }
+}

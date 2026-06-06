@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    // WebWorker (not DOM) gives us the Web-standard `crypto.randomUUID()` global
+    // with zero external @types, and without introducing a global `Node` that
+    // would clash with our own Node interface.
+    "lib": ["ES2022", "WebWorker"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  // Only the framework-agnostic core is type-checked here; the test file is
+  // bun-coupled and checked at runtime by `bun test`.
+  "include": ["src"]
+}
